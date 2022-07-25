@@ -10,7 +10,7 @@ Firstly install the:
  nvm install --lts
  ~~~
 
- * yarn
+ * enable yarn
  ~~~nvm
  corepack enable
  ~~~

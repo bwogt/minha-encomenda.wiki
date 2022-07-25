@@ -50,6 +50,7 @@ cd minha-encomenda
  ~~~
 
 8. Download Expo Go in your smartphone
-[Android devices](https://play.google.com/store/apps/details?id=host.exp.exponent&referrer=www)
 
-[Apple devies](https://apps.apple.com/app/apple-store/id982107779)
+* [Android devices](https://play.google.com/store/apps/details?id=host.exp.exponent&referrer=www)
+
+* [Apple devies](https://apps.apple.com/app/apple-store/id982107779)

@@ -15,18 +15,3 @@ Firstly install the:
  corepack enable
  ~~~
 
- * install packages
- ~~~yarn
- yarn install
- ~~~
- 
- * update sdk 
- ~~~yarn
- yarn upgrade
- ~~~ 
-
- * start project
- ~~~yarn
- yarn start
- ~~~
-

@@ -53,4 +53,4 @@ cd minha-encomenda
 
 * [Android devices](https://play.google.com/store/apps/details?id=host.exp.exponent&referrer=www)
 
-* [Apple devies](https://apps.apple.com/app/apple-store/id982107779)
+* [Apple devices](https://apps.apple.com/app/apple-store/id982107779)

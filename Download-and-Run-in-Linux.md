@@ -3,3 +3,7 @@ Firstly install the:
  * nvm
   ~~~curl
   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+
+ * node js lts
+ ~~~nvm
+ nvm install --lts

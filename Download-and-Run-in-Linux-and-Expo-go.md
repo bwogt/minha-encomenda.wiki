@@ -49,7 +49,7 @@ cd minha-encomenda
  yarn start
  ~~~
 
-8. Download Expo Go in your smartphone
+8. Download Expo Go on your smartphone
 
 * [Android devices](https://play.google.com/store/apps/details?id=host.exp.exponent&referrer=www)
 

@@ -14,3 +14,19 @@ Firstly install the:
  ~~~nvm
  corepack enable
  ~~~
+
+ * install packages
+ ~~~yarn
+ yarn install
+ ~~~
+ 
+ * update sdk 
+ ~~~yarn
+ yarn upgrade
+ ~~~ 
+
+ * start project
+ ~~~yarn
+ yarn start
+ ~~~
+

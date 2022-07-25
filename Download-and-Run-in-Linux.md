@@ -33,3 +33,18 @@ https://github.com/bruw/minha-encomenda.git
 ~~~terminal
 cd minha-encomenda
 ~~~
+
+5. Install the packages
+ ~~~yarn
+ yarn install
+ ~~~
+
+6. Update SDK
+ ~~~yarn
+ yarn upgrade
+ ~~~  
+
+7. Start the project
+ ~~~yarn
+ yarn start
+ ~~~

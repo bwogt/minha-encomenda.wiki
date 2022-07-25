@@ -23,9 +23,11 @@ mkdir workspace
 cd workspace
 ~~~
 
-3. Clone the project
-Clone the minha-encomenda project:
+3. Clone the project minha-encomenda:
 
 ~~~git
 https://github.com/bruw/minha-encomenda.git
 ~~~
+
+4. Access the project folder
+$ cd minha-encomenda

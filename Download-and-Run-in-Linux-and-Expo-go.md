@@ -1,16 +1,16 @@
 1. Requeriments 
 Firstly install the:
- * nvm
+ * Nvm
   ~~~curl
   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/$VERSION/install.sh | bash
   ~~~
 
- * node js lts
+ * Node JS lts
  ~~~nvm
  nvm install --lts
  ~~~
 
- * enable yarn
+ * Enable yarn
  ~~~nvm
  corepack enable
  ~~~

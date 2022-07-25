@@ -11,4 +11,6 @@ Firstly install the:
  ~~~
 
  * yarn
+ ~~~nvm
  corepack enable
+ ~~~

@@ -30,4 +30,6 @@ https://github.com/bruw/minha-encomenda.git
 ~~~
 
 4. Access the project folder
-$ cd minha-encomenda
+~~~terminal
+cd minha-encomenda
+~~~

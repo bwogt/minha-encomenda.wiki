@@ -22,3 +22,10 @@ Use the commands below to create and access the new folder:
 mkdir workspace
 cd workspace
 ~~~
+
+3. Clone the project
+Clone the minha-encomenda project:
+
+~~~git
+https://github.com/bruw/minha-encomenda.git
+~~~

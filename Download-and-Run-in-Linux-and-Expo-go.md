@@ -15,6 +15,7 @@ Firstly install the:
  corepack enable
  ~~~
 
+
 2. Create a new folder and access it:
 Use the commands below to create and access the new folder:
 
@@ -23,31 +24,37 @@ mkdir workspace
 cd workspace
 ~~~
 
+
 3. Clone the project minha-encomenda:
 
 ~~~git
 https://github.com/bruw/minha-encomenda.git
 ~~~
 
+
 4. Access the project folder
 ~~~terminal
 cd minha-encomenda
 ~~~
+
 
 5. Install the packages
  ~~~yarn
  yarn install
  ~~~
 
+
 6. Update SDK
  ~~~yarn
  yarn upgrade
  ~~~  
 
+
 7. Start the project
  ~~~yarn
  yarn start
  ~~~
+
 
 8. Download Expo Go on your smartphone
 

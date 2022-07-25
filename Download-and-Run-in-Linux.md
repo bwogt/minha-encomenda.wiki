@@ -15,3 +15,10 @@ Firstly install the:
  corepack enable
  ~~~
 
+2. Create a new folder and access it:
+Use the commands below to create and access the new folder:
+
+~~~terminal
+mkdir workspace
+cd workspace
+~~~
